@@ -6,7 +6,7 @@ RUN apt-get update && apt-get install -y \
     libsm6 \
     libxext6 \
     git \
-    libgl1-mesa-glx \
+    libgl1\
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app

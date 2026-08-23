@@ -14,7 +14,7 @@ torchvision
 tqdm
 yapf
 lpips
-gdown
 fastapi
 uvicorn
 python-multipart
+gdown # supports downloading the large file from Google Drive

@@ -1,4 +1,6 @@
 ﻿venv/
 __pycache__/
 *.pyc
-CodeFormer/weights/
+CodeFormer/weights/*
+!CodeFormer/weights/swinir/
+!CodeFormer/weights/swinir/003_realSR_BSRGAN_DFO_s64w8_SwinIR-M_x4_GAN.pth
